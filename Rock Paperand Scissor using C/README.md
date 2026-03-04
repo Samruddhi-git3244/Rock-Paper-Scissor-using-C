@@ -18,7 +18,7 @@ The user plays against the computer, and the winner is decided based on standard
 ## ▶ How to Run
 
 Compile:
-gcc main.c -o game
+gcc game.c -o game
 
 Run:
 ./game
